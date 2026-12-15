@@ -1,0 +1,4 @@
+schema: spec-driven
+
+context: |
+  Fixture project for openspec-tui tests.

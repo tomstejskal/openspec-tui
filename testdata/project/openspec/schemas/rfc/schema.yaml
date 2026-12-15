@@ -1,0 +1,18 @@
+name: rfc
+version: 1
+description: Request for comments, then a plan
+artifacts:
+  - id: rfc
+    generates: rfc.md
+    description: The request for comments
+    template: rfc.md
+    requires: []
+  - id: plan
+    generates: plan.md
+    description: The implementation plan
+    template: plan.md
+    requires:
+      - rfc
+apply:
+  requires: [plan]
+  tracks: plan.md
