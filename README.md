@@ -158,3 +158,7 @@ DUMP_ROOT=~/code/my-app DUMP_W=120 DUMP_H=35 DUMP_KEYS="j j 2" go test ./interna
 
 This project is planned with OpenSpec itself: see `openspec/changes/` for the current change, and
 `openspec validate --strict` to check it.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
